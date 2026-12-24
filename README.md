@@ -1,2 +1,5 @@
-# pointage-dei-cartes
-Fonds de cartes
+# Cartes hors connexion
+
+Cartes vectorielles de 9 pays d'Afrique de l'Ouest (Bénin, Burkina Faso, Côte d'Ivoire, Ghana, Guinée, Libéria, Mali, Niger, Togo), au format PMTiles découpé en morceaux de 4 Mo. `cartes.json` donne la liste des morceaux et leur empreinte SHA-256.
+
+Données : © contributeurs OpenStreetMap, Overture Maps Foundation, édition du 16/12/2026. Licence des données : [ODbL](https://opendatacommons.org/licenses/odbl/1-0/) ; lieux (places) d'Overture Maps : [CDLA Permissive 2.0](https://cdla.dev/permissive-2-0/).
