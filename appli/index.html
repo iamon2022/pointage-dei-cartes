@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Installer DEI Survey terrain</title>
+<style>body{margin:0;font:17px/1.5 system-ui,sans-serif;background:#eef1f7;color:#1b2333}main{max-width:460px;margin:0 auto;padding:32px 20px}h1{color:#002060;font-size:26px;margin:0 0 4px}
+#v{color:#52607a;margin:0 0 20px}a.b{display:block;background:#002060;color:#fff;text-align:center;text-decoration:none;font-weight:700;padding:16px;border-radius:12px}ul,ol{padding-left:22px}li{margin:6px 0}h2{font-size:18px;margin:26px 0 6px}[hidden]{display:none}</style></head>
+<body><main><h1>DEI Survey terrain</h1><p id="v">Recherche de la dernière version…</p><a class="b" id="a" hidden>Télécharger l'application</a>
+<div id="n" hidden><h2>Nouveautés</h2><ul id="l"></ul></div>
+<h2>Installer</h2><ol><li>Ouvrez cette page dans Chrome, sur un téléphone Android 8 ou plus récent.</li><li>Touchez « Télécharger l'application », puis ouvrez le fichier.</li><li>Autorisez l'installation depuis Chrome si Android le demande.</li><li>Si Play Protect affiche un avertissement : « Plus de détails », puis « Installer quand même ».</li></ol>
+<p><strong>Déjà installée ?</strong> Installez par-dessus, sans désinstaller : vos points restent dans le téléphone.</p></main>
+<script>
+const $ = i => document.getElementById(i);
+fetch('../appli.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.json()).then(j => {
+  const d = j.date.split('-').reverse().join('/');
+  $('v').textContent = 'Version ' + j.version + ' du ' + d + ' · ' + (j.taille / 1e6).toFixed(1).replace('.', ',') + ' Mo';
+  $('a').href = '../' + j.apk; $('a').hidden = false;
+  (j.nouveautes || []).forEach(t => { const li = document.createElement('li'); li.textContent = t; $('l').append(li); }); $('n').hidden = !(j.nouveautes || []).length;
+}).catch(() => { $('v').textContent = "Pas de réseau, ou site indisponible. Rechargez la page dans un moment."; });
+</script></body></html>
