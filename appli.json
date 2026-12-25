@@ -1,0 +1,12 @@
+{
+ "version": "1.43",
+ "date": "2026-12-25",
+ "apk": "appli/DEI-Survey-terrain_v1.43.apk",
+ "taille": 2734482,
+ "sha256": "41fe618c7c21a8afb9bc0bffeaedcb9e1a401ea4b74b40293f5518ef2aef13df",
+ "nouveautes": [
+  "Avis automatique quand une nouvelle version est disponible",
+  "Nœuds télécom et câbles, avec export AutoCAD au gabarit Orange CI",
+  "Rappel de sauvegarde des points"
+ ]
+}

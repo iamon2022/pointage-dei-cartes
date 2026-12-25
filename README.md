@@ -4,4 +4,6 @@ Cartes vectorielles de 9 pays d'Afrique de l'Ouest (Bénin, Burkina Faso, Côte 
 
 Les fichiers `*-routes-*` contiennent le réseau routier de chaque pays (graphe compact, gzip), pour le calcul d'itinéraire sans réseau.
 
+`appli.json` indique la dernière version de l'application Android DEI Survey terrain, dont l'APK est dans `appli/`. L'application le lit pour afficher « Nouvelle version disponible ».
+
 Données : © contributeurs OpenStreetMap, Overture Maps Foundation, édition du 16/12/2026. Licence des données : [ODbL](https://opendatacommons.org/licenses/odbl/1-0/) ; lieux (places) d'Overture Maps : [CDLA Permissive 2.0](https://cdla.dev/permissive-2-0/).
