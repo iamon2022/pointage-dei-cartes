@@ -6,4 +6,6 @@ Les fichiers `*-routes-*` contiennent le réseau routier de chaque pays (graphe 
 
 `appli.json` indique la dernière version de l'application Android DEI Survey terrain, dont l'APK est dans `appli/`. L'application le lit pour afficher « Nouvelle version disponible ». La page `appli/index.html` propose toujours cette dernière version.
 
+Le manuel d'utilisation (PDF et Word) est dans `manuel/`. Les noms de fichiers ne changent pas d'une version à l'autre, pour garder les mêmes liens.
+
 Données : © contributeurs OpenStreetMap, Overture Maps Foundation, édition du 16/12/2026. Licence des données : [ODbL](https://opendatacommons.org/licenses/odbl/1-0/) ; lieux (places) d'Overture Maps : [CDLA Permissive 2.0](https://cdla.dev/permissive-2-0/).
