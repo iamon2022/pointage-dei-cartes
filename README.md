@@ -8,6 +8,6 @@ Les fichiers `*-routes-*` contiennent le réseau routier de chaque pays (graphe 
 
 Le manuel d'utilisation (PDF, Word et PowerPoint) est dans `manuel/`. Les noms de fichiers ne changent pas d'une version à l'autre, pour garder les mêmes liens.
 
-Le dossier `plan-gps/` fait la même chose pour l'application Plan GPS : `plan-gps/appli.json` (dernière version), l'APK et la page d'installation `plan-gps/index.html`.
+Le dossier `plan-gps/` fait la même chose pour l'application Plan GPS : `plan-gps/appli.json` (dernière version), l'APK, la page d'installation `plan-gps/index.html` et le manuel, dans `plan-gps/manuel/`.
 
 Données : © contributeurs OpenStreetMap, Overture Maps Foundation, édition du 16/12/2026. Licence des données : [ODbL](https://opendatacommons.org/licenses/odbl/1-0/) ; lieux (places) d'Overture Maps : [CDLA Permissive 2.0](https://cdla.dev/permissive-2-0/).
