@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Installer Plan GPS</title>
+<style>body{margin:0;font:17px/1.5 system-ui,sans-serif;background:#eef1f7;color:#1b2333}main{max-width:460px;margin:0 auto;padding:32px 20px}h1{color:#002060;font-size:26px;margin:0 0 4px}
+#v{color:#52607a;margin:0 0 20px}a.b{display:block;background:#002060;color:#fff;text-align:center;text-decoration:none;font-weight:700;padding:16px;border-radius:12px}ul,ol{padding-left:22px}li{margin:6px 0}h2{font-size:18px;margin:26px 0 6px}[hidden]{display:none!important}button.b{display:block;width:100%;border:0;background:#002060;color:#fff;font:inherit;font-weight:700;padding:16px;border-radius:12px}</style></head>
+<body><main><h1>Plan GPS</h1><p id="v">Recherche de la dernière version…</p><a class="b" id="a" hidden>Télécharger l'application</a><button class="b" id="r" type="button" hidden>Réessayer</button>
+<div id="n" hidden><h2>Nouveautés</h2><ul id="l"></ul></div>
+<h2>Installer</h2><ol><li>Ouvrez cette page dans Chrome, sur un téléphone Android 8 ou plus récent.</li><li>Touchez « Télécharger l'application », puis ouvrez le fichier.</li><li>Autorisez l'installation depuis Chrome si Android le demande.</li><li>Si Play Protect affiche un avertissement : « Plus de détails », puis « Installer quand même ».</li></ol>
+<p><strong>Déjà installée ?</strong> Installez par-dessus, sans désinstaller : vos plans et vos notes restent dans le téléphone.</p>
+<p><strong>Vous utilisiez Plan GPS dans Chrome ?</strong> L'application démarre vide. Dans Chrome : ☰ → Sauvegarder et restaurer → « Créer la sauvegarde ». Puis, dans l'application, même page : « Choisir une sauvegarde ».</p>
+<p style="color:#52607a;font-size:14px">Lecture des DWG : LibreDWG, licence GPL v3, sources : <a href="https://github.com/mlightcad/libredwg-web">libredwg-web</a>.</p></main>
+<script>
+const $ = i => document.getElementById(i);
+async function lire() {                              // le bouton de téléchargement n'apparaît qu'une fois la version connue
+  $('r').hidden = true; $('v').textContent = 'Recherche de la dernière version…';
+  const c = new AbortController(), t = setTimeout(() => c.abort(), 20000);
+  try {
+    const r = await fetch('appli.json?t=' + Date.now(), { cache: 'no-store', signal: c.signal }); if (!r.ok) throw new Error(r.status);
+    const j = await r.json();
+    $('v').textContent = 'Version ' + j.version + ' du ' + j.date.split('-').reverse().join('/') + ' · ' + (j.taille / 1e6).toFixed(1).replace('.', ',') + ' Mo';
+    $('a').href = '../' + j.apk; $('a').hidden = false;
+    $('l').replaceChildren(...(j.nouveautes || []).map(x => { const li = document.createElement('li'); li.textContent = x; return li; })); $('n').hidden = !(j.nouveautes || []).length;
+  } catch { $('v').textContent = 'Pas de réseau, ou site indisponible.'; $('r').hidden = false; } finally { clearTimeout(t); }
+}
+$('r').onclick = lire;
+addEventListener('online', () => { if ($('a').hidden) lire(); });
+lire();
+</script></body></html>

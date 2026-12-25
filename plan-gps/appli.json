@@ -1,0 +1,12 @@
+{
+ "version": "13.1",
+ "date": "2026-12-25",
+ "apk": "plan-gps/Plan-GPS_v13.1.apk",
+ "taille": 2509512,
+ "sha256": "30e30b0b6610b8ba0f284441cd543d6292d8552f4372ec41226556d594f02335",
+ "nouveautes": [
+  "Avis automatique quand une nouvelle version est publiée",
+  "Thèmes de l'interface : cinq affichages et dix couleurs",
+  "Import de points, comparaison de plans et tournées"
+ ]
+}
