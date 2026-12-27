@@ -1,14 +1,14 @@
 {
- "version": "1.59",
+ "version": "1.63",
  "date": "2026-12-27",
- "apk": "appli/DEI-Survey-terrain_v1.59.apk",
- "taille": 4484149,
- "sha256": "ea24bda3850a70449eb3bc21bcb3489b23e01ba5c20a735a845d5cd1514c4569",
+ "apk": "appli/DEI-Survey-terrain_v1.63.apk",
+ "taille": 4508795,
+ "sha256": "9fd34091de67408ec2b4cf654eadb72d14e668567c9ed54d0ac9902c23ca068a",
  "nouveautes": [
-  "Scan des étiquettes et signature sur les rapports. Android demande l'appareil photo : acceptez",
-  "Fiche « Nœud GC » : chambre ou poteau ; type de mission à choisir",
-  "Photo gardée si le téléphone ferme l'application ; dessin sur les photos, description dictée",
-  "Déplacer un point ; symbole au choix ; votre trajet en vert ; lieux proches",
-  "Bureau : regrouper les missions, quantitatif, comparer plan et terrain, résumé du jour"
+  "Zone de pointage : importez un ou plusieurs KMZ ; un point placé en dehors est signalé. Nouveau type de mission « Déploiement FTTH »",
+  "Fond de la zone au choix : coloré, transparent ou masqué",
+  "Plans AutoCAD plus fidèles : hachures, cotes, tirets, vraies tailles de texte",
+  "Plans déjà importés : importez-les de nouveau pour voir les hachures et les cotes",
+  "Depuis la v1.45 : scan des étiquettes, signature, fiche « Nœud GC ». Android demande l'appareil photo : acceptez"
  ]
 }
