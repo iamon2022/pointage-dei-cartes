@@ -1,12 +1,14 @@
 {
- "version": "1.45",
- "date": "2026-12-25",
- "apk": "appli/DEI-Survey-terrain_v1.45.apk",
- "taille": 3869321,
- "sha256": "501f66f2a73f3211bab266c21f7f925008fd206030f8ebefc49de9f2a2316466",
+ "version": "1.59",
+ "date": "2026-12-27",
+ "apk": "appli/DEI-Survey-terrain_v1.59.apk",
+ "taille": 4484149,
+ "sha256": "ea24bda3850a70449eb3bc21bcb3489b23e01ba5c20a735a845d5cd1514c4569",
  "nouveautes": [
-  "Export AutoCAD en DWG ou en DXF, au choix, sans réseau",
-  "Export AutoCAD corrigé : les fichiers s'ouvrent dans AutoCAD",
-  "Fiche d'un point : changer de type n'efface plus les champs saisis"
+  "Scan des étiquettes et signature sur les rapports. Android demande l'appareil photo : acceptez",
+  "Fiche « Nœud GC » : chambre ou poteau ; type de mission à choisir",
+  "Photo gardée si le téléphone ferme l'application ; dessin sur les photos, description dictée",
+  "Déplacer un point ; symbole au choix ; votre trajet en vert ; lieux proches",
+  "Bureau : regrouper les missions, quantitatif, comparer plan et terrain, résumé du jour"
  ]
 }
