@@ -1,14 +1,14 @@
 {
- "version": "15.0",
+ "version": "15.1",
  "date": "2026-12-29",
- "apk": "plan-gps/Plan-GPS_v15.0.apk",
+ "apk": "plan-gps/Plan-GPS_v15.1.apk",
  "taille": 2554637,
- "sha256": "710561f392a421066655d2eada9b37d5db9b51314a07b64f82f6d2097e12ef49",
+ "sha256": "33cf8fa036ecfbc59ae7c86fafcc0b7032d538ad19e6e8e3998b0054dd85a3a8",
  "nouveautes": [
+  "Nouveau nom : Plan GPS devient DEI Plan GPS. Vos plans et vos notes sont conservés",
   "Avancement des travaux : marquez les câbles et les ouvrages terminés, le pourcentage se calcule",
   "Rapport du jour en PDF, et regroupement au bureau des retours de plusieurs agents",
   "Photos : flèches, cercles, date et coordonnées sur l'image",
-  "Votre position s'affiche avec une flèche qui indique votre direction",
-  "Rappel de sauvegarde et bouton « Signaler un problème »"
+  "Votre position en flèche, rappel de sauvegarde et bouton « Signaler un problème »"
  ]
 }
