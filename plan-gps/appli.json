@@ -1,11 +1,14 @@
 {
- "version": "14.1",
- "date": "2026-12-27",
- "apk": "plan-gps/Plan-GPS_v14.1.apk",
- "taille": 2529992,
- "sha256": "4b66b2a38d54da1456e068b68e7c931fc62d20724acb9db8dd3d5d34f864d79d",
+ "version": "15.0",
+ "date": "2026-12-29",
+ "apk": "plan-gps/Plan-GPS_v15.0.apk",
+ "taille": 2554637,
+ "sha256": "710561f392a421066655d2eada9b37d5db9b51314a07b64f82f6d2097e12ef49",
  "nouveautes": [
-  "Alerte de proximité des câbles dessinés sur le plan : son, vibration et distance au choix",
-  "Nouveau logo orange, pour distinguer Plan GPS de DEI Survey terrain"
+  "Avancement des travaux : marquez les câbles et les ouvrages terminés, le pourcentage se calcule",
+  "Rapport du jour en PDF, et regroupement au bureau des retours de plusieurs agents",
+  "Photos : flèches, cercles, date et coordonnées sur l'image",
+  "Votre position s'affiche avec une flèche qui indique votre direction",
+  "Rappel de sauvegarde et bouton « Signaler un problème »"
  ]
 }
