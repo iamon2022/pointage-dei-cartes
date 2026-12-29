@@ -1,14 +1,14 @@
 {
- "version": "1.63",
- "date": "2026-12-27",
- "apk": "appli/DEI-Survey-terrain_v1.63.apk",
- "taille": 4508795,
- "sha256": "9fd34091de67408ec2b4cf654eadb72d14e668567c9ed54d0ac9902c23ca068a",
+ "version": "1.78",
+ "date": "2026-12-29",
+ "apk": "appli/DEI-Survey-terrain_v1.78.apk",
+ "taille": 4668844,
+ "sha256": "81f111820da8af69728234de397a94f78209cbf77c17bd7376bf8fa72daadeb3",
  "nouveautes": [
-  "Zone de pointage : importez un ou plusieurs KMZ ; un point placé en dehors est signalé. Nouveau type de mission « Déploiement FTTH »",
-  "Fond de la zone au choix : coloré, transparent ou masqué",
-  "Plans AutoCAD plus fidèles : hachures, cotes, tirets, vraies tailles de texte",
-  "Plans déjà importés : importez-les de nouveau pour voir les hachures et les cotes",
-  "Depuis la v1.45 : scan des étiquettes, signature, fiche « Nœud GC ». Android demande l'appareil photo : acceptez"
+  "Toucher un point montre sa distance. Sur un poteau ou une chambre : « Ajouter un nœud télécom »",
+  "Câbles : rouge à créer, vert existant, accrochés aux points. Portées trop longues et chambres sans fourreau libre signalées",
+  "Fiche de Survey Orange : la remplir, la faire signer, l'envoyer en PDF",
+  "Suivi des anomalies, tournée du jour, avancement par zone, autorisations, plan de soudure",
+  "Corbeille : un point supprimé se récupère pendant 30 jours. Nouveau logo blanc sur fond bleu"
  ]
 }
