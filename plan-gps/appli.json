@@ -1,14 +1,16 @@
 {
- "version": "16.0",
+ "version": "17.2",
  "date": "2026-12-30",
- "apk": "plan-gps/Plan-GPS_v16.0.apk",
- "taille": 2562829,
- "sha256": "a6381332410abce20876a2b17b810082c54d892b3c79b602018eeb54817c6c19",
+ "apk": "plan-gps/Plan-GPS_v17.2.apk",
+ "taille": 2612052,
+ "sha256": "f68660927268c487276f4ecd4ca42ced60d967c9f6d07eeb0c6d83e7259e489d",
  "nouveautes": [
-  "Accueil : votre dernier plan, l'avancement, le rapport du jour et la sauvegarde",
-  "Barre du bas : Position, Photo, Suivi, Mesurer. Les autres outils sont dans « Plus »",
-  "Pastille GPS toujours visible : verte jusqu'à 8 m, orange jusqu'à 15 m, rouge au-delà",
-  "Menu rangé en quatre groupes, avec vos quatre favoris en haut",
-  "Mode gants : boutons et textes plus grands (menu, Réglages)"
+  "Loupe : cherchez aussi des coordonnées GPS ou une adresse",
+  "Écran éteint : le tracé et l'alerte câbles continuent, téléphone en poche. Pas d'alerte ne veut pas dire pas de câble",
+  "Missions : le bureau envoie un seul fichier avec le plan, les points et les consignes",
+  "Notes vocales, dictée et position plus précise dans chaque note",
+  "Plan de récolement : la vraie position des câbles et des ouvrages, en PDF et DXF",
+  "Tableau de bord : avancement par agent, zone et semaine",
+  "Un plan s'affiche en entier à l'ouverture"
  ]
 }
