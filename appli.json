@@ -1,14 +1,14 @@
 {
- "version": "1.78",
- "date": "2026-12-29",
- "apk": "appli/DEI-Survey-terrain_v1.78.apk",
- "taille": 4668844,
- "sha256": "81f111820da8af69728234de397a94f78209cbf77c17bd7376bf8fa72daadeb3",
+ "version": "1.89",
+ "date": "2026-12-30",
+ "apk": "appli/DEI-Survey-terrain_v1.89.apk",
+ "taille": 4988600,
+ "sha256": "7dab4b4b8a6b54a3fab23caab54661d5750c78abb549165cc8fbba545eb89b15",
  "nouveautes": [
-  "Toucher un point montre sa distance. Sur un poteau ou une chambre : « Ajouter un nœud télécom »",
-  "Câbles : rouge à créer, vert existant, accrochés aux points. Portées trop longues et chambres sans fourreau libre signalées",
-  "Fiche de Survey Orange : la remplir, la faire signer, l'envoyer en PDF",
-  "Suivi des anomalies, tournée du jour, avancement par zone, autorisations, plan de soudure",
-  "Corbeille : un point supprimé se récupère pendant 30 jours. Nouveau logo blanc sur fond bleu"
+  "Écrans plus simples : fiche en gros boutons, mode terrain, guide de démarrage dans le menu ☰",
+  "Note vocale sur un point, économie de batterie, zoom beaucoup plus près sur le plan",
+  "Liste Excel des points à visiter. Application en français, anglais, espagnol ou chinois",
+  "Dupliquer une mission, schéma synoptique, fibres disponibles, rapport de la semaine, code d'accès",
+  "Points ouverts directement dans l'application DEI Plan GPS, si elle est installée"
  ]
 }
