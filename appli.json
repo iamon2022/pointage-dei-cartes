@@ -1,14 +1,14 @@
 {
- "version": "1.89",
- "date": "2026-12-30",
- "apk": "appli/DEI-Survey-terrain_v1.89.apk",
- "taille": 4988600,
- "sha256": "7dab4b4b8a6b54a3fab23caab54661d5750c78abb549165cc8fbba545eb89b15",
+ "version": "1.93",
+ "date": "2026-12-31",
+ "apk": "appli/DEI-Survey-terrain_v1.93.apk",
+ "taille": 5054136,
+ "sha256": "574d7437e90eaa2c61e496d33facd1f707c07d2c47fedae12f0cd54664043761",
  "nouveautes": [
-  "Écrans plus simples : fiche en gros boutons, mode terrain, guide de démarrage dans le menu ☰",
-  "Note vocale sur un point, économie de batterie, zoom beaucoup plus près sur le plan",
-  "Liste Excel des points à visiter. Application en français, anglais, espagnol ou chinois",
-  "Dupliquer une mission, schéma synoptique, fibres disponibles, rapport de la semaine, code d'accès",
-  "Points ouverts directement dans l'application DEI Plan GPS, si elle est installée"
+  "Photos d'une mission envoyées seules, en un fichier .zip, avec les coordonnées GPS sur chaque photo",
+  "Photos à prendre indiquées pour chaque type de point, photos avant et après travaux",
+  "Bouton « Annuler » après une modification, fiche sécurité à signer avant le premier point du jour",
+  "Dossier de récolement en un seul fichier, taille des noms des points au choix",
+  "Pour le chef d'équipe : tableau de bord, planning, règles de l'équipe, modification de plusieurs points"
  ]
 }
