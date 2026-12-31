@@ -1,14 +1,14 @@
 {
- "version": "1.93",
+ "version": "1.94",
  "date": "2026-12-31",
- "apk": "appli/DEI-Survey-terrain_v1.93.apk",
- "taille": 5054136,
- "sha256": "574d7437e90eaa2c61e496d33facd1f707c07d2c47fedae12f0cd54664043761",
+ "apk": "appli/DEI-Survey-terrain_v1.94.apk",
+ "taille": 5086904,
+ "sha256": "aa610ebb4feebc45e8fcce9a242068744aaa10d6ef8e18c6c0091e28e57a6662",
  "nouveautes": [
-  "Photos d'une mission envoyées seules, en un fichier .zip, avec les coordonnées GPS sur chaque photo",
-  "Photos à prendre indiquées pour chaque type de point, photos avant et après travaux",
-  "Bouton « Annuler » après une modification, fiche sécurité à signer avant le premier point du jour",
-  "Dossier de récolement en un seul fichier, taille des noms des points au choix",
-  "Pour le chef d'équipe : tableau de bord, planning, règles de l'équipe, modification de plusieurs points"
+  "Profil Agent ou Chef d'équipe : l'agent ne voit que l'essentiel, et le menu ☰ permet de chercher une fonction",
+  "Pointage en série : la fiche est reprise et la référence avance seule (P-012, puis P-013)",
+  "Carte plus lisible : les noms ne se recouvrent plus, les points proches se regroupent de loin",
+  "Avis si une photo semble floue ou trop sombre ; il ne bloque jamais",
+  "Comparaison de deux passages, et mode entraînement avec une mission fictive"
  ]
 }
