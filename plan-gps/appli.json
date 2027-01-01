@@ -1,13 +1,12 @@
 {
- "version": "17.4",
+ "version": "17.5",
  "date": "2027-01-01",
- "apk": "plan-gps/Plan-GPS_v17.4.apk",
- "taille": 2620244,
- "sha256": "824ddfe48180b7c0070deebfc416b27e076bb97100ae372bf1015bc9940b4708",
+ "apk": "plan-gps/Plan-GPS_v17.5.apk",
+ "taille": 2624340,
+ "sha256": "7bd692ab56bdd4f37b7004cc0c5e30477415e7831ef105046ba7a58196642a5b",
  "nouveautes": [
-  "Itinéraire : la route jusqu'à un ouvrage du plan, en voiture ou à pied, tracée sur la carte (réseau nécessaire)",
-  "Appui long sur un ouvrage : sa fiche s'ouvre, puis touchez « Guider »",
-  "Les câbles restent visibles quand vous agrandissez un plan très étendu",
-  "Les points des couches SHP s'affichent"
+  "Boussole sur le plan, à gauche : touchez-la pour la voir en grand",
+  "Pour la masquer ou la remettre : ☰ > Terrain > Boussole",
+  "Flèche de position et guidage réglés sur le nord de la carte"
  ]
 }
