@@ -1,12 +1,12 @@
 {
- "version": "17.5",
+ "version": "17.8",
  "date": "2027-01-01",
- "apk": "plan-gps/Plan-GPS_v17.5.apk",
- "taille": 2624340,
- "sha256": "7bd692ab56bdd4f37b7004cc0c5e30477415e7831ef105046ba7a58196642a5b",
+ "apk": "plan-gps/Plan-GPS_v17.8.apk",
+ "taille": 2644820,
+ "sha256": "0221784488dc3df78278b890eefe6e970e4e4514e6408232d3569cd074b27c6b",
  "nouveautes": [
-  "Boussole sur le plan, à gauche : touchez-la pour la voir en grand",
-  "Pour la masquer ou la remettre : ☰ > Terrain > Boussole",
-  "Flèche de position et guidage réglés sur le nord de la carte"
+  "Audit du réseau : ☰ > Terrain > Audit du réseau. Touchez chaque élément et notez son état",
+  "Rapport du jour en PDF, Excel ou KMZ (Google Earth)",
+  "Tout supprimer, pour ce plan ou pour tous : ☰ > Réglages. Faites une sauvegarde avant"
  ]
 }
